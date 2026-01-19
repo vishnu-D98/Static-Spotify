@@ -1,3 +1,15 @@
+/* CHANGE: Added a new rule for the demo banner */
+.demo-banner {
+    background-color: #1db954; /* Using Spotify's green for brand consistency, but still a warning color */
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+    border-bottom: 3px solid #1ed760;
+    font-weight: bold;
+}
+
+
 * {
     margin: 0;
     padding: 0;
